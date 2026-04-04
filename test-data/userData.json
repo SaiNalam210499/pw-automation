@@ -1,0 +1,20 @@
+{
+  "details": {
+    "username": "John Doe",
+    "email": "johndoe_test123@gmail.com",
+    "password": "Test@1234",
+    "day": "10",
+    "month": "6",
+    "year": "1995",
+    "firstName": "John",
+    "lastName": "Doe",
+    "company": "Test Corp",
+    "address1": "123 Main Street",
+    "address2": "Apt 4B",
+    "country": "United States",
+    "state": "New York",
+    "city": "New York",
+    "zipcode": "10001",
+    "mobileNumber": "9876543210"
+  }
+}
