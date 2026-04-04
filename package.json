@@ -1,0 +1,22 @@
+{
+  "name": "pw-automation",
+  "version": "1.0.0",
+  "description": "This repo is used playwright automation scripts",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaiNalam210499/pw-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SaiNalam210499/pw-automation/issues"
+  },
+  "homepage": "https://github.com/SaiNalam210499/pw-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
