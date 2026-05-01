@@ -18,28 +18,25 @@ export default defineConfig({
   workers: 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
-  timeout: 60*1000,
+  timeout: 120 * 1000,
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Base URL to use in actions like `await page.goto('')`. */
-    baseURL: 'https://automationexercise.com',
+    /* Base URL to use in actions like `await page.goto('')`. *
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
-    headless: false,
-    screenshot: 'only-on-failure',
-    launchOptions:{
-      headless:false,
-      args:['--start-maximized']
-    }
   },
 
   /* Configure projects for major browsers */
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: {
+        channel: 'chrome',
+        headless: false,
+        viewport: null,
+      },
     },
 
     // {

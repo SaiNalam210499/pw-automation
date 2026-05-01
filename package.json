@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "This repo is used playwright automation scripts",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SaiNalam210499/pw-automation.git"
@@ -16,7 +20,7 @@
   },
   "homepage": "https://github.com/SaiNalam210499/pw-automation#readme",
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.59.1",
     "@types/node": "^25.5.0"
   }
 }

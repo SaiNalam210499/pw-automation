@@ -1,5 +1,5 @@
 import { Page, Locator, expect } from '@playwright/test';
-import userData from '../test-data/userData.json';
+import userData from '../../test-data/automation-execution/userData.json';
 
 const data = userData.details;
 
@@ -7,6 +7,7 @@ export class SignUpPage {
     readonly page: Page;
 
     // Step 1 - Signup form
+    readonly signButton: Locator;
     readonly usernameInput: Locator;
     readonly emailInput: Locator;
     readonly signupButton: Locator;
@@ -34,12 +35,13 @@ export class SignUpPage {
         this.page = page;
 
         // Step 1
+        this.signButton = page.locator("//a[@href='/login']");
         this.usernameInput = page.locator("//input[@data-qa='signup-name']");
         this.emailInput = page.locator("//input[@data-qa='signup-email']");
         this.signupButton = page.locator("//button[@data-qa='signup-button']");
 
         // Step 2
-        this.passwordInput = page.locator("//input[@data-qa='password']");
+        this.passwordInput = page.locator("#password");
         this.daySelect = page.locator("//select[@data-qa='days']");
         this.monthSelect = page.locator("//select[@data-qa='months']");
         this.yearSelect = page.locator("//select[@data-qa='years']");
@@ -60,7 +62,8 @@ export class SignUpPage {
 
     // ✅ Navigate to login/signup page
     async navigate() {
-        await this.page.goto('/login');
+        await this.page.goto('https://automationexercise.com');
+        await this.signButton.click();
     }
 
     // ✅ Step 1: Enter name and email, click Signup

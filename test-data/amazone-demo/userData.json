@@ -1,0 +1,14 @@
+{
+  "details": {
+    "firstName": "Alice",
+    "lastName": "Johnson",
+    "email": "alice.johnson+demo@example.com",
+    "password": "DemoPass123!",
+    "address": "100 Demo Street",
+    "city": "Seattle",
+    "state": "WA",
+    "postalCode": "98101",
+    "phoneNumber": "2065551234",
+    "country": "United States"
+  }
+}
